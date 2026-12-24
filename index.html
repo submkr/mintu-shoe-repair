@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0b">
+  <meta name="description" content="Mintu Shoe Repair — handmade genuine leather shoes and expert shoe repairs in Sundarbari, AEC Road, near Ayurvedic College.">
+  <title>Mintu Shoe Repair | Handmade Leather Shoes & Expert Repairs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b0b0b;--panel:#141414;--gold:#c9a45c;--gold2:#e6c982;--cream:#f4efe5;--muted:#aaa49a;--line:#30291d}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topbar{border-bottom:1px solid #28231b;color:var(--muted);font-size:12px;letter-spacing:.08em;padding:9px 0}
+    .topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:10;background:#0b0b0bea;backdrop-filter:blur(12px);border-bottom:1px solid #28231b}
+    nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px}.mark{width:42px;height:42px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-family:"Playfair Display";font-size:22px}
+    .brand strong{display:block;font-family:"Playfair Display";font-size:17px;letter-spacing:.09em}.brand small{display:block;color:var(--gold);font-size:9px;letter-spacing:.24em}
+    .navlinks{display:flex;align-items:center;gap:26px;font-size:13px;color:#d4cec3}.navlinks a:hover{color:var(--gold2)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;background:var(--gold);color:#17130c;font-weight:700;font-size:13px;border:1px solid var(--gold);transition:.2s;cursor:pointer}
+    .btn:hover{background:var(--gold2);transform:translateY(-1px)}.btn-outline{background:transparent;color:var(--gold)}
+    .hero{min-height:650px;display:grid;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,#090909 0%,#090909f2 38%,#0909095c 100%),url('https://images.unsplash.com/photo-1614252369475-5312998e2d9a?auto=format&fit=crop&w=1900&q=85') center/cover}
+    .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0b0b0b 0%,transparent 26%,transparent 80%,#0b0b0b55);pointer-events:none}
+    .hero-inner{position:relative;z-index:1;padding:95px 0;max-width:660px}.eyebrow{color:var(--gold2);font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:700}
+    h1,h2,h3{font-family:"Playfair Display",serif;font-weight:500;line-height:1.12}h1{font-size:clamp(46px,7vw,82px);margin:22px 0 20px;letter-spacing:-.035em}h1 span{color:var(--gold2);font-style:italic}
+    .hero p{max-width:520px;color:#c8c0b4;font-size:16px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+    .trust{display:flex;gap:28px;flex-wrap:wrap;margin-top:58px;padding-top:23px;border-top:1px solid #ffffff25;color:#c6bfb4;font-size:12px}.trust b{color:var(--gold2);font-size:19px;display:block;font-family:"Playfair Display"}
+    section{padding:94px 0}.section-head{max-width:650px;margin-bottom:38px}.section-head h2{font-size:clamp(34px,4vw,49px);margin:12px 0}.section-head p{color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{background:var(--panel);border:1px solid #2a261f;padding:28px;min-height:205px}.service .num{color:var(--gold);font-family:"Playfair Display";font-size:14px}.service h3{font-size:24px;margin:17px 0 9px}.service p{color:var(--muted);font-size:14px;margin:0}
+    .about{background:#111;border-top:1px solid #28231b;border-bottom:1px solid #28231b}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .about-photo{min-height:420px;background:linear-gradient(0deg,#0005,#0000),url('https://images.unsplash.com/photo-1520639888713-7851133b1ed0?auto=format&fit=crop&w=1100&q=85') center/cover;border:1px solid #4a3b22}
+    .about h2{font-size:clamp(36px,4vw,50px);margin:12px 0 18px}.about p{color:var(--muted)}.goldline{width:62px;height:2px;background:var(--gold);margin:24px 0}
+    .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.work-card{background:var(--panel);border:1px solid #2a261f;overflow:hidden}.work-card img{width:100%;height:245px;object-fit:cover;display:block;background:#211d16}.work-card .work-info{padding:17px}.work-card h3{font-size:19px;margin:0 0 5px}.work-card p{font-size:12px;color:var(--muted);margin:0}
+    .empty-gallery{grid-column:1/-1;border:1px dashed #514329;padding:35px;text-align:center;color:var(--muted)}
+    .contact{background:linear-gradient(135deg,#17130d,#0d0d0d 65%);border-top:1px solid #352a19}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact h2{font-size:clamp(36px,4vw,50px);margin:12px 0}.contact p{color:var(--muted)}.detail{padding:17px 0;border-bottom:1px solid #342c20}.detail small{color:var(--gold);letter-spacing:.13em;text-transform:uppercase;font-size:10px}.detail div{margin-top:5px}
+    .mapbox{min-height:330px;border:1px solid #4a3b22;background:#171717;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;color:var(--muted)}
+    footer{padding:26px 0;color:#8d877e;font-size:12px;border-top:1px solid #28231b}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .admin{background:#101010;border:1px solid #30291d;padding:24px;margin-top:35px}.admin h3{font-size:24px;margin:0 0 6px}.admin p{color:var(--muted);font-size:13px}.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.admin input,.admin textarea,.admin select{width:100%;padding:12px;background:#090909;border:1px solid #453a28;color:var(--cream);font:inherit}.admin textarea{min-height:85px}.admin label{font-size:12px;color:var(--gold2);display:block;margin-bottom:6px}.admin .full{grid-column:1/-1}.admin-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.status{font-size:12px;color:var(--gold2);min-height:20px;margin-top:10px}.hidden{display:none!important}
+    .wa-float{position:fixed;right:20px;bottom:20px;z-index:20;border-radius:50px;box-shadow:0 8px 30px #0009}
+    @media(max-width:760px){.navlinks{display:none}.hero{min-height:620px;background-position:58% center}.hero-inner{padding:75px 0}.services{grid-template-columns:1fr}.about-grid,.contact-grid{grid-template-columns:1fr}.about-photo{min-height:300px;order:2}.gallery-grid{grid-template-columns:1fr 1fr}.work-card img{height:180px}.admin-grid{grid-template-columns:1fr}.admin .full{grid-column:auto}section{padding:70px 0}}
+    @media(max-width:460px){.gallery-grid{grid-template-columns:1fr}.work-card img{height:230px}.trust{gap:18px}.topbar .wrap{font-size:10px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>HANDCRAFTED LEATHER • THOUGHTFUL REPAIRS</span><span>SUNDRABARI · AEC ROAD</span></div></div>
+  <header><nav class="wrap">
+    <a class="brand" href="#home"><span class="mark">M</span><span><strong>MINTU SHOE REPAIR</strong><small>CRAFT · CARE · COMFORT</small></span></a>
+    <div class="navlinks"><a href="#services">Services</a><a href="#about">Our Story</a><a href="#work">Our Work</a><a href="#contact">Contact</a></div>
+    <a class="btn" href="https://wa.me/918486220985" target="_blank" rel="noopener">WhatsApp Us ↗</a>
+  </nav></header>
+
+  <main>
+    <section class="hero" id="home"><div class="wrap"><div class="hero-inner">
+      <div class="eyebrow">10 YEARS OF HANDS-ON CRAFTSMANSHIP</div>
+      <h1>Good shoes deserve<br><span>a second life.</span></h1>
+      <p>Handmade genuine leather shoes and careful repairs for the pairs you love. Skilled hands, honest work, and attention to every detail.</p>
+      <div class="actions"><a class="btn" href="#work">Explore Our Work ↓</a><a class="btn btn-outline" href="https://wa.me/918486220985?text=Hello%20Mintu%20Shoe%20Repair%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener">Get a Repair Enquiry ↗</a></div>
+      <div class="trust"><div><b>10 Years</b>Craft experience</div><div><b>Made by Hand</b>Leather footwear</div><div><b>All Kinds</b>Of shoe repairs</div></div>
+    </div></div></section>
+
+    <section id="services"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">WHAT WE DO</div><h2>Care for every step.</h2><p>From a fresh pair made to your taste to bringing your favourite shoes back into shape.</p></div>
+      <div class="services">
+        <article class="service"><div class="num">01 / CUSTOM</div><h3>Genuine Leather Shoes</h3><p>New leather shoes made with care, attention to detail and a focus on lasting comfort.</p></article>
+        <article class="service"><div class="num">02 / REPAIR</div><h3>All Kinds of Shoe Repairs</h3><p>Practical repair work to help extend the life of your everyday and special-occasion footwear.</p></article>
+        <article class="service"><div class="num">03 / RESTORE</div><h3>Care & Restoration</h3><p>Give worn footwear a refresh with careful attention to its finish, fit and overall condition.</p></article>
+      </div>
+    </div></section>
+
+    <section class="about" id="about"><div class="wrap about-grid">
+      <div class="about-photo" role="img" aria-label="Leather shoes in a craftsman's workshop"></div>
+      <div><div class="eyebrow">THE CRAFTSMAN</div><h2>Made with skill.<br><span style="color:var(--gold2);font-style:italic">Repaired with care.</span></h2><div class="goldline"></div>
+        <p>Mintu brings 10 years of hands-on experience to handmade genuine leather footwear and shoe repair. Every pair is treated with patience and care, because good craftsmanship should be made to last.</p>
+        <p>Visit the shop in Sundarbari, AEC Road, near Ayurvedic College.</p><a class="btn btn-outline" href="#contact">Find the shop ↗</a>
+      </div>
+    </div></section>
+
+    <section id="work"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">THE WORKSHOP GALLERY</div><h2>Our work, up close.</h2><p>Browse handmade designs and repair work from the shop. New photos can be added by the owner through the upload area below.</p></div>
+      <div class="gallery-grid" id="gallery"><div class="empty-gallery">The gallery is ready for Mintu's own shoe designs and repair photos.<br>Photos will appear here after the owner uploads them.</div></div>
+      <div class="admin" id="owner-panel">
+        <h3>Owner's gallery manager</h3><p>Sign in with the owner's authorised account to upload new designs, add repair photos or remove gallery items. First-time setup instructions are included in the website folder.</p>
+        <div id="login-area">
+          <div class="admin-grid">
+            <div><label for="admin-email">Owner email</label><input id="admin-email" type="email" placeholder="Owner email address"></div>
+            <div><label for="admin-password">Password</label><input id="admin-password" type="password" placeholder="Account password"></div>
+          </div>
+          <div class="admin-actions"><button class="btn" id="login-btn" type="button">Owner sign in</button></div>
+        </div>
+        <div id="upload-area" class="hidden">
+          <div class="admin-grid">
+            <div><label for="work-title">Work / design name</label><input id="work-title" maxlength="80" placeholder="e.g. Handmade leather formal shoes"></div>
+            <div><label for="work-type">Category</label><select id="work-type"><option>Handmade shoes</option><option>Shoe repair</option><option>Restoration</option><option>Other work</option></select></div>
+            <div class="full"><label for="work-description">Short description (optional)</label><textarea id="work-description" maxlength="300" placeholder="Tell customers a little about this work"></textarea></div>
+            <div class="full"><label for="work-photo">Choose a photo</label><input id="work-photo" type="file" accept="image/*"></div>
+          </div>
+          <div class="admin-actions"><button class="btn" id="upload-btn" type="button">Upload to gallery</button><button class="btn btn-outline" id="logout-btn" type="button">Sign out</button></div>
+        </div>
+        <div class="status" id="admin-status" aria-live="polite"></div>
+      </div>
+    </div></section>
+
+    <section class="contact" id="contact"><div class="wrap contact-grid">
+      <div><div class="eyebrow">COME BY OR SAY HELLO</div><h2>Let's look after<br>your shoes.</h2><p>Contact Mintu for a repair enquiry or to ask about a handmade genuine leather pair.</p>
+        <div class="detail"><small>Visit the shop</small><div>Sundarbari, AEC Road, near Ayurvedic College</div></div>
+        <div class="detail"><small>Call / WhatsApp</small><div><a href="tel:+918486220985">+91 84862 20985</a></div></div>
+        <div class="detail"><small>Owner</small><div>Mintu</div></div>
+        <div style="margin-top:25px"><a class="btn" href="https://wa.me/918486220985?text=Hello%20Mintu%20Shoe%20Repair%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener">Message on WhatsApp ↗</a></div>
+      </div>
+      <div class="mapbox"><div><div style="font-size:30px;color:var(--gold)">⌖</div><strong style="color:var(--cream)">Mintu Shoe Repair</strong><p>Sundarbari, AEC Road,<br>near Ayurvedic College</p><a class="btn btn-outline" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sundarbari%2C%20AEC%20Road%20near%20Ayurvedic%20College">Open in Google Maps ↗</a></div></div>
+    </div></section>
+  </main>
+  <footer><div class="wrap footer-row"><span>© <span id="year"></span> Mintu Shoe Repair. Crafted with care.</span><span>Handmade leather shoes · Shoe repairs</span></div></footer>
+  <a class="btn wa-float" href="https://wa.me/918486220985" target="_blank" rel="noopener" aria-label="Chat with Mintu on WhatsApp">WhatsApp ↗</a>
+
+  <script type="module">
+    // Add your Supabase project URL and anon/public key here after setup.
+    const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
+    const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+    const CONFIGURED = !SUPABASE_URL.startsWith("YOUR_") && !SUPABASE_ANON_KEY.startsWith("YOUR_");
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const statusEl = document.getElementById("admin-status");
+    const loginArea = document.getElementById("login-area");
+    const uploadArea = document.getElementById("upload-area");
+    const gallery = document.getElementById("gallery");
+    let supabase = null;
+    let currentUser = null;
+
+    function status(message){ statusEl.textContent = message; }
+    function escapeHtml(value=""){return String(value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+    function renderGallery(items){
+      if(!items || !items.length){gallery.innerHTML='<div class="empty-gallery">No work has been uploaded yet. Mintu can add the first photos using the owner gallery manager.</div>';return;}
+      gallery.innerHTML=items.map(item=>`<article class="work-card">
+        <img src="${escapeHtml(item.image_url)}" alt="${escapeHtml(item.title)}" loading="lazy">
+        <div class="work-info"><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.category || "Our work")}${item.description ? " · "+escapeHtml(item.description):""}</p>
+        ${currentUser ? `<button class="btn btn-outline delete-work" data-id="${escapeHtml(item.id)}" style="margin-top:12px;padding:8px 12px">Delete photo</button>` : ""}</div></article>`).join("");
+      document.querySelectorAll(".delete-work").forEach(btn=>btn.addEventListener("click",()=>deleteWork(btn.dataset.id)));
+    }
+    async function loadGallery(){
+      if(!supabase){return;}
+      const {data,error}=await supabase.from("gallery").select("*").order("created_at",{ascending:false});
+      if(error){status("Gallery could not load. Check the setup instructions.");return;}
+      renderGallery(data);
+    }
+    async function deleteWork(id){
+      if(!confirm("Remove this gallery item?")) return;
+      const {data:item}=await supabase.from("gallery").select("image_path").eq("id",id).single();
+      const {error}=await supabase.from("gallery").delete().eq("id",id);
+      if(error){status("Could not delete this item.");return;}
+      if(item?.image_path) await supabase.storage.from("shoe-work").remove([item.image_path]);
+      status("Gallery item removed.");loadGallery();
+    }
+    document.getElementById("login-btn").addEventListener("click",async()=>{
+      if(!CONFIGURED){status("Website setup is not finished yet. Follow SETUP.md to connect the free gallery service.");return;}
+      const email=document.getElementById("admin-email").value.trim();
+      const password=document.getElementById("admin-password").value;
+      status("Signing in…");
+      const {data,error}=await supabase.auth.signInWithPassword({email,password});
+      if(error){status("Sign-in failed. Check the owner email and password.");return;}
+      currentUser=data.user;loginArea.classList.add("hidden");uploadArea.classList.remove("hidden");status("Signed in. You can now manage the gallery.");loadGallery();
+    });
+    document.getElementById("logout-btn").addEventListener("click",async()=>{
+      await supabase.auth.signOut();currentUser=null;uploadArea.classList.add("hidden");loginArea.classList.remove("hidden");status("Signed out.");loadGallery();
+    });
+    document.getElementById("upload-btn").addEventListener("click",async()=>{
+      const file=document.getElementById("work-photo").files[0];
+      const title=document.getElementById("work-title").value.trim();
+      const category=document.getElementById("work-type").value;
+      const description=document.getElementById("work-description").value.trim();
+      if(!file || !title){status("Please enter a name and choose a photo.");return;}
+      if(!file.type.startsWith("image/")){status("Please choose an image file.");return;}
+      if(file.size>8*1024*1024){status("Please choose an image smaller than 8 MB.");return;}
+      status("Uploading photo…");
+      const safeName=file.name.toLowerCase().replace(/[^a-z0-9.-]/g,"-");
+      const path=`${Date.now()}-${safeName}`;
+      const {error:uploadError}=await supabase.storage.from("shoe-work").upload(path,file,{upsert:false,contentType:file.type});
+      if(uploadError){status("Photo upload failed. Check storage permissions.");return;}
+      const {data:urlData}=supabase.storage.from("shoe-work").getPublicUrl(path);
+      const {error:insertError}=await supabase.from("gallery").insert({title,category,description,image_url:urlData.publicUrl,image_path:path,owner_id:currentUser.id});
+      if(insertError){await supabase.storage.from("shoe-work").remove([path]);status("Could not save gallery details.");return;}
+      document.getElementById("work-title").value="";
+      document.getElementById("work-description").value="";
+      document.getElementById("work-photo").value="";
+      status("Photo published to the website.");loadGallery();
+    });
+
+    if(CONFIGURED){
+      const {createClient}=await import("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm");
+      supabase=createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
+      const {data:{session}}=await supabase.auth.getSession();
+      if(session){currentUser=session.user;loginArea.classList.add("hidden");uploadArea.classList.remove("hidden");}
+      await loadGallery();
+    } else {
+      status("Gallery upload setup pending. See SETUP.md in the website folder.");
+    }
+  </script>
+</body>
+</html>
